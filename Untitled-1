@@ -1,0 +1,42 @@
+const routes = [
+    { id: 1, from: "Uttara North", to: "Uttara Center", price: 30, departure: "08:05 AM", arrival: "08:12 AM" },
+    { id: 2, from: "Uttara North", to: "Uttara South", price: 40, departure: "08:15 AM", arrival: "08:30 AM" },
+    { id: 3, from: "Uttara North", to: "Pallabi", price: 50, departure: "08:25 AM", arrival: "08:50 AM" },
+    { id: 4, from: "Uttara North", to: "Mirpur 10", price: 60, departure: "08:40 AM", arrival: "09:10 AM" },
+    { id: 5, from: "Uttara Center", to: "Uttara South", price: 30, departure: "09:00 AM", arrival: "09:10 AM" },
+    { id: 6, from: "Uttara Center", to: "Pallabi", price: 45, departure: "09:15 AM", arrival: "09:40 AM" },
+    { id: 7, from: "Uttara Center", to: "Mirpur 10", price: 55, departure: "09:30 AM", arrival: "10:00 AM" },
+    { id: 8, from: "Uttara South", to: "Pallabi", price: 35, departure: "10:00 AM", arrival: "10:20 AM" },
+    { id: 9, from: "Uttara South", to: "Mirpur 10", price: 50, departure: "10:15 AM", arrival: "10:45 AM" },
+    { id: 10, from: "Pallabi", to: "Mirpur 10", price: 40, departure: "10:30 AM", arrival: "10:50 AM" },
+    { id: 11, from: "Pallabi", to: "Kazipara", price: 45, departure: "11:00 AM", arrival: "11:25 AM" },
+    { id: 12, from: "Mirpur 10", to: "Kazipara", price: 35, departure: "11:15 AM", arrival: "11:35 AM" },
+    { id: 13, from: "Kazipara", to: "Shahbagh", price: 50, departure: "11:40 AM", arrival: "12:05 PM" },
+    { id: 14, from: "Shahbagh", to: "Motijheel", price: 60, departure: "12:10 PM", arrival: "12:40 PM" },
+    { id: 15, from: "Uttara North", to: "Kazipara", price: 70, departure: "07:50 AM", arrival: "08:35 AM" },
+    { id: 16, from: "Uttara North", to: "Motijheel", price: 100, departure: "08:00 AM", arrival: "09:10 AM" },
+    { id: 17, from: "Uttara Center", to: "Kazipara", price: 60, departure: "09:20 AM", arrival: "10:05 AM" },
+    { id: 18, from: "Uttara South", to: "Motijheel", price: 90, departure: "10:30 AM", arrival: "11:40 AM" },
+    { id: 19, from: "Pallabi", to: "Motijheel", price: 80, departure: "11:00 AM", arrival: "12:10 PM" },
+    { id: 20, from: "Kazipara", to: "Motijheel", price: 50, departure: "12:15 PM", arrival: "12:45 PM" },
+    { id: 21, from: "Uttara North", to: "Shahbagh", price: 85, departure: "08:10 AM", arrival: "09:05 AM" },
+    { id: 22, from: "Uttara Center", to: "Shahbagh", price: 75, departure: "09:30 AM", arrival: "10:25 AM" },
+    { id: 23, from: "Uttara South", to: "Shahbagh", price: 70, departure: "10:45 AM", arrival: "11:40 AM" },
+    { id: 24, from: "Pallabi", to: "Shahbagh", price: 60, departure: "11:20 AM", arrival: "12:15 PM" },
+    { id: 25, from: "Uttara North", to: "Mirpur 10", price: 55, departure: "08:20 AM", arrival: "08:50 AM" },
+    { id: 26, from: "Uttara Center", to: "Mirpur 10", price: 50, departure: "09:40 AM", arrival: "10:10 AM" },
+    { id: 27, from: "Uttara South", to: "Kazipara", price: 45, departure: "10:50 AM", arrival: "11:15 AM" },
+    { id: 28, from: "Pallabi", to: "Kazipara", price: 40, departure: "11:10 AM", arrival: "11:35 AM" },
+    { id: 29, from: "Uttara North", to: "Pallabi", price: 50, departure: "08:25 AM", arrival: "08:50 AM" },
+    { id: 30, from: "Uttara Center", to: "Pallabi", price: 45, departure: "09:15 AM", arrival: "09:40 AM" },
+    { id: 31, from: "Uttara South", to: "Pallabi", price: 35, departure: "10:00 AM", arrival: "10:20 AM" },
+    { id: 32, from: "Mirpur 10", to: "Shahbagh", price: 70, departure: "11:50 AM", arrival: "12:40 PM" },
+    { id: 33, from: "Kazipara", to: "Shahbagh", price: 55, departure: "12:10 PM", arrival: "12:50 PM" },
+    { id: 34, from: "Uttara North", to: "Motijheel", price: 100, departure: "08:00 AM", arrival: "09:10 AM" },
+    { id: 35, from: "Uttara Center", to: "Motijheel", price: 95, departure: "09:35 AM", arrival: "10:45 AM" },
+    { id: 36, from: "Uttara South", to: "Motijheel", price: 90, departure: "10:30 AM", arrival: "11:40 AM" }
+  ];
+
+  // Save to localStorage (force overwrite)
+  localStorage.setItem("routes", JSON.stringify(routes));
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MetroRoyale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MAIN LANDING -->
+<div class="container" id="mainPage">
+  <h1>MetroRoyale</h1>
+  <button class="primary" id="adminBtn">Admin</button>
+  <button class="secondary" id="userBtn">User</button>
+</div>
+
+<!-- USER LANDING -->
+<div class="container" id="userPage">
+  <h1>User Portal</h1>
+  <button class="primary" id="signupBtn">Sign Up</button>
+  <button class="secondary" id="loginBtn">Log In</button>
+</div>
+
+<!-- SIGNUP MODAL -->
+<div class="modal" id="signupModal">
+  <div class="modal-content">
+    <span class="close" id="signupClose">✖</span>
+    <h2>Sign Up</h2>
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="text" id="username" placeholder="Username">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone Number">
+    <input type="password" id="password" placeholder="Password">
+    <button class="primary" id="createAccountBtn">Create Account</button>
+  </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <span class="close" id="loginClose">✖</span>
+    <h2>Log In</h2>
+    <input type="text" id="loginUsername" placeholder="Username">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button class="secondary" id="loginAccountBtn">Log In</button>
+  </div>
+</div>
+
+<!-- MAIN MENU -->
+<div class="container" id="mainMenuPage">
+  <h1 id="welcomeMsg">Welcome!</h1>
+  <div class="menu-buttons">
+    <button class="primary" id="viewRoutesBtn">View Routes</button>
+    <button class="secondary" id="searchRoutesBtn">Search Routes</button>
+    <button class="primary" id="bookTicketBtn">Book Ticket</button>
+    <button class="secondary" id="addFundsBtn">Add Funds</button>
+    <button class="primary" id="viewWalletBtn">View Wallet Balance</button>
+    <button class="secondary" id="previewTicketBtn">Preview Ticket</button>
+    <button class="primary" id="submitComplaintBtn">Submit Complaints</button>
+  </div>
+</div>
+
+<!-- VIEW ROUTES PAGE -->
+<div class="container" id="routesPage" style="display:none;">
+  <h1>Available Routes</h1>
+  <ul id="routesList"></ul>
+  <button class="secondary" id="backToMenuBtn">Back to Main Menu</button>
+</div>
+
+<!-- SEARCH ROUTES PAGE -->
+<div class="container" id="searchRoutesPage" style="display:none;">
+  <h1>Search Routes</h1>
+  <input type="text" id="searchInput" placeholder="Enter starting route..." style="width: 80%; padding:10px; margin-bottom: 10px;">
+  <button class="primary" id="searchBtn">Search</button>
+  <ul id="searchResults" style="margin-top:15px;"></ul>
+  <button class="secondary" id="backFromSearchBtn" style="margin-top:15px;">Back to Main Menu</button>
+</div>
+
+<!-- BOOK TICKET PAGE -->
+<div class="container" id="bookTicketPage" style="display:none;">
+  <h1>Book Ticket</h1>
+  <div class="booking-container">
+    <!-- Station Boxes -->
+    <div class="station-boxes" id="stationBoxes"></div>
+
+    <!-- Booking Form -->
+    <div class="booking-form">
+      <label for="startStation">Select Departure and Arrival Stations</label>
+      <p id="ticketPrice">Price: -</p>
+      <button class="primary" id="confirmBookingBtn">Confirm Booking</button>
+      <button class="secondary" id="backFromBookingBtn">Back to Main Menu</button>
+    </div>
+  </div>
+</div>
+
+<!-- TICKET PREVIEW PAGE (for Last Ticket Preview) -->
+<div class="container" id="ticketPreviewPage" style="display:none;">
+  <h1>Last Ticket Preview</h1>
+  <div id="ticketPreviewDetails" style="text-align:left; padding: 15px; background:#1e293b; border-radius:8px; color:#fff;">
+    <!-- Ticket preview details will be inserted here dynamically -->
+  </div>
+  <button class="secondary" id="backFromPreviewBtn" style="margin-top:15px;">Back to Main Menu</button>
+</div>
+
+
+
+    
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}
+
+#userPage {
+  display: none;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #38bdf8;
+  color: black;
+}
+
+.secondary {
+  background: #22c55e;
+  color: black;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #020617;
+  padding: 25px;
+  width: 350px;
+  border-radius: 8px;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  color: #f87171;
+}
+
+#mainMenuPage {
+  display: none;
+}
+
+.menu-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.menu-buttons button {
+  width: 100%;
+  font-size: 1rem;
+}
+
+#userPage,
+#mainMenuPage {
+  display: none;
+}
+
+#routesPage {
+  display: none;
+  text-align: left;
+  max-height: 70vh;   /* limit height to 70% of viewport */
+  overflow-y: auto;   /* enable vertical scroll if content exceeds max height */
+  padding: 15px;      /* add some padding inside */
+  background: #1e293b;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+#routesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#routesList li {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+
+#searchRoutesPage {
+  display: none;
+  text-align: left;
+}
+
+#searchResults {
+  list-style: none;
+  padding: 0;
+}
+
+#searchResults li {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.booking-container {
+  display: flex;
+  gap: 20px;
+}
+
+.station-boxes {
+  display: grid;
+  grid-template-columns: 2fr 2fr; /* 2 columns for boxes */
+  gap: 10px;
+  width: 50%;
+}
+
+.station-boxes div {
+  padding: 15px;
+  background: #1e293b;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+}
+
+.booking-form {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-form select, .booking-form p, .booking-form button {
+  margin-top: 5px;
+}
+
+.station-boxes div.selected {
+  background: #0ea5e9; /* Highlight selected box */
+  color: #fff;
+}
+
+.container {
+  padding: 20px;
+}
+
+
+#ticketPreviewPage {
+  display: none; /* hidden initially */
+  padding: 20px;
+  background-color: #0f172a;
+}
+
+#ticketPreviewDetails {
+  background-color: #1e293b;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#ticketPreviewDetails h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
